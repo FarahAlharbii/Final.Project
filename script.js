@@ -1215,12 +1215,12 @@ async function handleEditNews(e) {
     const result = await updateNews(id, updatedData);
 
     if (result.success) {
-        showAlert("تم تحديث الخبر بنجاح", "success");
+        showAlert("تم تحديث الخبر بنجاح");
         closeEditNewsModal(); // <-- هنا نفس طريقة closeAddNewsModal
         await loadAdminNewsManager();
         await loadNews();
     } else {
-       showAlert("حدث خطأ أثناء التعديل", "error");
+       showAlert("حدث خطأ أثناء التعديل");
 
     }
 }
@@ -1301,4 +1301,5 @@ async function showConfirm(title, message) {
             resolve(false);
         });
     });
+
 }
